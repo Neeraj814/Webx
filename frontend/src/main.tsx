@@ -6,8 +6,6 @@ import { Provider } from 'react-redux'
 import store from './redux/store.ts'
 import { persistStore } from 'redux-persist'
 import { PersistGate } from 'redux-persist/integration/react'
-
-// 1. ADD THIS IMPORT (Adjust the path if your context is elsewhere)
 import { AuthProvider } from './contexts/AuthContext' 
 
 const persistor = persistStore(store);
